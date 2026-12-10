@@ -1,0 +1,20 @@
+{
+  "pesquisa": {
+    "allowedTools": ["buscar_livro"],
+    "maxSteps": 4,
+    "maxSpendUsd": 0.01,
+    "maxOutputTokens": 300
+  },
+  "atendente": {
+    "allowedTools": ["buscar_livro", "consultar_emprestimo", "renovar_emprestimo", "cancelar_reserva"],
+    "maxSteps": 5,
+    "maxSpendUsd": 0.02,
+    "maxOutputTokens": 500
+  },
+  "resumidor": {
+    "allowedTools": ["buscar_livro"],
+    "maxSteps": 20,
+    "maxSpendUsd": 0.02,
+    "maxOutputTokens": 800
+  }
+}

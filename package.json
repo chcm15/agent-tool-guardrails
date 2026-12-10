@@ -1,0 +1,19 @@
+{
+  "name": "agent-tool-guardrails",
+  "version": "0.1.0",
+  "description": "Guardrails para ferramentas de agentes: allowlist, confirmação humana, teto de passos e de gasto.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "test": "node --import tsx --import ./test/setup.ts --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "tsx": "4.21.1",
+    "typescript": "5.9.3"
+  }
+}
